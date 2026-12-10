@@ -1,2 +1,7 @@
-data/fraud_data.csv
+data/*.zip
+data/*.csv
+data/*.json
 
+.DS_Store
+
+src/__pycache__
