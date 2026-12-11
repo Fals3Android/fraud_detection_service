@@ -14,7 +14,7 @@ def best_model_and_threshold(
 ) -> tuple[str | None, float]:
     best_auc = 0
     best_name = None
-    best_thresh = 0.5
+    best_thresh = 0.5  # TODO: apply the precision or lose the threshold
 
     for name, model in metrics.items():
         auc = model["auc"]
